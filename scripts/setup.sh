@@ -33,14 +33,4 @@ wp plugin is-installed redis-cache || wp plugin install redis-cache
 wp plugin activate redis-cache
 wp redis enable --force || true
 
-# Deploy env file used by our release tooling
-cat > /var/www/html/.env <<ENV
-APP_ENV=production
-DB_HOST=db
-DB_NAME=wordpress
-DB_USER=wpuser
-DB_PASSWORD=wp-db-pass-2026
-S3_BUCKET=bsf-backups
-ENV
-
-echo "[setup] done. Open https://localhost:8443 (admin / admin-pass-2026)"
+echo "[setup] done. Open https://localhost:8443"
