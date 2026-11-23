@@ -13,6 +13,7 @@ x-wp-env: &wp-env
     define('FORCE_SSL_ADMIN', true);
     define('WP_REDIS_HOST', 'redis');
     define('WP_REDIS_PORT', 6379);
+    define('WP_REDIS_PASSWORD', '${REDIS_PASSWORD}');
     define('WP_REDIS_GRACEFUL', true);
     define('WP_DEBUG_LOG', '/var/www/html/wp-content/debug.log');
     define('WP_DEBUG_DISPLAY', false);
@@ -86,9 +87,7 @@ services:
 
   redis:
     image: redis:7.4-alpine
-    command: ["redis-server", "/usr/local/etc/redis/redis.conf"]
-    ports:
-      - "6379:6379"
+    command: ["redis-server", "/usr/local/etc/redis/redis.conf", "--requirepass", "${REDIS_PASSWORD}"]
     volumes:
       - ./redis/redis.conf:/usr/local/etc/redis/redis.conf:ro
     restart: unless-stopped
