@@ -28,3 +28,4 @@ SELECT
     REPEAT('x', 120),
     DATE_SUB('2026-10-01 00:00:00', INTERVAL (n % 730) DAY)
 FROM seq;
+ALTER TABLE wp_bsf_orders ADD INDEX idx_customer_created (customer_email, created_at);
