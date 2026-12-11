@@ -1,14 +1,5 @@
-# Brainstorm Force: DevOps Take-Home Assignment
 
-Thanks for applying! This assignment is a small copy of the kind of stack you'd look after with us: WordPress on Nginx + PHP-FPM, MariaDB, Redis, a Next.js SaaS app behind a load balancer, and S3 backups.
 
-**It's broken.** Your job is to find out why, fix it properly, and explain what you did.
-
-- **Time:** plan for about **3–4 hours** of focused work. Please don't spend much more; we care about how you think, not polish.
-- **Deadline:** 3 days from when you receive it.
-- **AI tools are allowed and encouraged.** We use Claude every day. Use it however you like. We'll ask you to tell us how you used it (see `AI-LOG.md`).
-
----
 
 ## 1. Requirements
 
